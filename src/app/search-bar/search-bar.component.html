@@ -1,0 +1,15 @@
+<div class="container mt-5">
+    <div class="row justify-content-center">
+      <div class="col-md-8 text-center">
+        <h1 class="mb-4">Social Media Search</h1>
+
+        <div class="input-group input-group-lg mb-4">
+          <input type="text" class="form-control" [(ngModel)]="query" placeholder="Search social media websites..." />
+          <button class="btn btn-primary">Search</button>
+        </div>
+
+        <app-search-results [query]="query"></app-search-results>
+      </div>
+    </div>
+  </div>
+  
